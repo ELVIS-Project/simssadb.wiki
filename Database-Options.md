@@ -49,8 +49,6 @@
 * Bad for aggregations (but are we going to do lots of aggregations?)
 * Not good for versioning (implications for provenance?)
 
-## MongoDB
-
 References
 
 [What are the Benefits of Graph Databases in Data Warehousing?](https://sonra.io/2017/06/12/benefits-graph-databases-data-warehousing/)
