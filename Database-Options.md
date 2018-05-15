@@ -85,6 +85,26 @@ return composer, work, section, instance, symb, image
 
 ---
 
+Get me the name and composer of all the works that have both a Pleni and a Crucifixus
+
+### SQL
+
+```SQL
+select distinct worktitle, composer, work_id_num from(
+		select musicalwork.title as worktitle, section.title as pleni_title, work_id, 
+				  composer, musicalwork.id as work_id_num from musicalwork
+		inner join sectioninwork  on sectioninwork.work_id == musicalwork.id
+		inner join section on sectioninwork.section_id == section.id
+		where section.title == "Pleni") pleni 
+inner join
+		(select section.title as crux_title, work_id from musicalwork
+		inner join sectioninwork  on sectioninwork.work_id == musicalwork.id
+		inner join section on sectioninwork.section_id == section.id
+		where section.title == "Crucifixus") crux			
+on pleni.work_id == crux.work_id
+
+```
+
 ## Other Graph Databases
 
 * AgensGraph
