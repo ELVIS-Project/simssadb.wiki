@@ -53,6 +53,8 @@
 
 ## Sample Queries
 
+---
+
 Get me the movements of all the pieces written by P. de la Rue which have both a XML file and an image
 
 ### SQL
@@ -80,6 +82,8 @@ match (composer:Composer {name:'P. de la Rue'})
 match (instance)<-[:MANIFESTS]-(image:Image)
 return composer, work, section, instance, symb, image
 ```
+
+---
 
 ## Other Graph Databases
 
