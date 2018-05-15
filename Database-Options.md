@@ -105,6 +105,16 @@ on pleni.work_id == crux.work_id
 
 ```
 
+###Cypher
+
+```java
+match (w:MusicalWork)
+match (w)<-[:PART_OF]-(p: Section {title: "Pleni"}) 
+match (w)<-[:PART_OF]-(c: Section {title: "Crucifixus"})
+optional match (w)<-[r:COMPOSED]-(com: Composer)
+return w, p, c, com
+```
+
 ## Other Graph Databases
 
 * AgensGraph
