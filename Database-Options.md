@@ -105,7 +105,7 @@ on pleni.work_id == crux.work_id
 
 ```
 
-###Cypher
+### Cypher
 
 ```java
 match (w:MusicalWork)
