@@ -13,38 +13,56 @@ Internal database attributes (such as unique IDs) are not shown.
 * Opus
 * Religiosity (Should it just be religious/secular or should we specify a religion?)
 * Bibliographic identifiers
+* URI
+* Date added
+* Added by
 
 ## Genre
 
 * Name
 * URI
+* Date added
+* Added by
 
 ## Geographic Area
 
 (as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
 * Name
 * URI
+* Date added
+* Added by
 
 ## Section
 
 * Title
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
+* URI
+* Date added
+* Added by
 
 ## Part
 
 * Title
+* URI
+* Date added
+* Added by
 
 ## Instrument/Voice
 
 * Name
 * URI
 * Hornbostel–Sachs Number (I know this is not universal but I thought it might be interesting to have?)
+* Date added
+* Added by
 
 ## Musical Instance
 
 This is abstract, I'm not too sure which attributes to add. I understood it to be a connector between musical work, image or symbolic file and source
 
 * Title
+* URI
+* Date added
+* Added by
 
 ## Symbolic Music File
 
@@ -53,7 +71,6 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Date added
 * Added by
 * Version (i.e. XML version 1.0, MEI version 3.0)
-* Link to the file (URI?)
 * Encoding date
 * Accidentals encoded (Y/N)
 * Real octave used (Y/N)
@@ -66,6 +83,9 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Steady tempo (Y/N)
 * Dynamic markings present (Y/N)
 * Performance markings present (Y/N)
+* URI
+* Date added
+* Added by
 
 ## Audio File
 
@@ -75,15 +95,20 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Date added
 * Added by
 * Version (i.e. FLAC version 1.3.2)
-* Link to the file (URI?)
 * Recording date
 * Encoding date
+* URI
+* Date added
+* Added by
 
 ## Audio Encoder
 
 * Software name
 * Software version
 * Configuration file (not too sure about this)
+* URI
+* Date added
+* Added by
 
 ## Image File
 
@@ -99,8 +124,10 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Color calibration
 * Pixel array (Pixel width vs height)
 * Spatial resolution (in ppi, pixels per inch)
-* Link to the file (URI?)
 * Encoding date
+* URI
+* Date added
+* Added by
 
 ## Image Encoder
 
@@ -113,29 +140,38 @@ Maybe some of the metadata above can go in here?
 ## Research Corpus
 
 * Name
-* Date created
+* URI
+* Date added
+* Added by
 
 ## Experimental Study
 
 * Title
-* Contributors (list)
-* Institution
 * Date performed
 * Published (Y/N)
 * Date published
 * Link to study
+* URI
+* Date added
+* Added by
 
 ## Extracted Feature
 
 * Name
 * Value (encoded as an array)
 * Extractor software (maybe this could also be an entity and would similar attributes to both encoder entities)
+* URI
+* Date added
+* Added by
 
 ## Symbolic Encoder
 
 * Software
 * Version
 * Configuration file (not too sure about this)
+* URI
+* Date added
+* Added by
 
 ## Source
 
@@ -145,11 +181,16 @@ Maybe some of the metadata above can go in here?
 * Editorial notes
 * Physical/Electronic
 * Language (can sources be in more than one language?)
+* URI
+* Date added
+* Added by
 
 ## Notation Type
 
 * Name
 * URI
+* Date added
+* Added by
 
 ## Person
 
@@ -157,31 +198,46 @@ Maybe some of the metadata above can go in here?
 * Date of birth
 * Date of death
 * URI
+* Date added
+* Added by
 
 ## Institution
 
 * Name
 * URI
+* Date added
+* Added by
 
 ## Page
 
 * Page number
+* URI
+* Date added
+* Added by
 
 ## Archive
 
 * Title
 * URI
+* Date added
+* Added by
 
 ## Collection of Sources
 
 * Title
 * Date of publication
+* URI
+* Date added
+* Added by
 
 ## Validator
 
 * Software
 * Version
 * Configuration file (not too sure about this)
+* URI
+* Date added
+* Added by
 
 References:
 
