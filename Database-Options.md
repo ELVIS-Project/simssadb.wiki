@@ -63,6 +63,15 @@
 * Flexible
 * Attributes represented as JSON
 * Query it both ways!
+* Support for label hierarchies
+  * Contributor -Is A-> Author -Is A-> Person 
+
+## Cons
+
+* Very new
+  * Released in 2017
+* Not a lot of tutorials
+* Documentation is not great
 
 ## Sample Queries
 
