@@ -50,6 +50,23 @@
 * Bad for aggregations (but are we going to do lots of aggregations?)
 * Not good for versioning (implications for provenance?)
 * Enterprise license is paid
+* Implementing and "enforcing" an ontology
+
+## Possible Solutions for the Ontology Problem
+
+* Triggers
+  * Every time someone adds a data, it triggers a procedure that triggers if the structure is valid
+    * i.e., it does not have any relationships not defined in the ontology
+  * The procedure would check that the relationships being entered conform to the ontology rather than checking for every possible wrong relationship, which is an exponential time problem
+
+* Python code
+  * The OGM driver enforces (on the Python level) the cardinality and existence of relationships
+  * Not a good solution from a software engineering perspective
+    * We would have to always use the OGM or have very careful future programmers
+
+* Meta-Graph validation
+  * Neo4j generates a meta-graph (a graph of what the database looks like)
+  * I'm currently exploring a way of having a "canonical" meta-graph that the database will validate against after every update (or every day if it's too computationally costly)
 
 ## AgensGraph
 
