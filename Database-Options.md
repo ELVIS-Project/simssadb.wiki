@@ -51,6 +51,19 @@
 * Not good for versioning (implications for provenance?)
 * Enterprise license is paid
 
+## AgensGraph
+
+* Mixed database (Graph/Relational)
+* Built on top of Postgresql
+* Can be queried with both SQL and Cypher (even on the same query!)
+* Open Source
+
+### Pros
+
+* Flexible
+* Attributes represented as JSON
+* Query it both ways!
+
 ## Sample Queries
 
 ---
@@ -117,10 +130,6 @@ return w, p, c, com
 
 ## Other Graph Databases
 
-* AgensGraph
-  * This one is very interesting
-  * Multi-model supporting both graph and relational models as well as storing attributes as JSON
-  * Can be queried using both Cypher and SQL
 * ArangoDB (multi-model)
 
 [What are the Benefits of Graph Databases in Data Warehousing?](https://sonra.io/2017/06/12/benefits-graph-databases-data-warehousing/)
