@@ -82,8 +82,9 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Length
 * Date added
 * Added by
-* Version (i.e. XML version 1.0, MEI version 3.0)
+* Version (i.e. FLAC version 1.3.2)
 * Link to the file (URI?)
+* Recording date
 * Encoding date
 
 ## Audio Encoder
@@ -126,8 +127,6 @@ Maybe some of the metadata above can go in here?
 ## Experimental Study
 
 * Title
-* Author
-  * (Maybe we should create a entity for authors? It could contain some basic info like name, title, institution, email, and many entities could reference it)
 * Contributors (list)
 * Institution
 * Date performed
@@ -152,8 +151,9 @@ Maybe some of the metadata above can go in here?
 * Title
 * Publisher
 * Date of publication
-* Number of pages
+* Editorial notes
 * Physical/Electronic
+* Language (can sources be in more than one language?)
 
 ## Notation Type
 
