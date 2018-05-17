@@ -3,7 +3,6 @@
 The following are ideas for the attributes of each entity. There are no relationships specified, i.e. a musical work containing
 a section. Those relationships are already defined in the [Entity Relationship Model.](https://ddmal.teamwork.com/#files/4093488) Not all of these fields are mandatory, but we could decide on
 which ones are and probably enforce them on the database.
-Internal database attributes (such as unique IDs) are not shown.
 
 ## Musical Work
 
