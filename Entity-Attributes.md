@@ -26,8 +26,9 @@ which ones are and probably enforce them on the database.
 * List of alternative spellings (not sure if this is necessary if we have an URI)
 * URI
 
-## Geographic Area (as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
+## Geographic Area
 
+(as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
 * Name
 * URI
 
