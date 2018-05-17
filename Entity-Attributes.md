@@ -19,14 +19,6 @@ Internal database attributes (such as unique IDs) are not shown.
 * Name
 * URI
 
-## Composer
-
-* Name
-* Date of birth
-* Date of death
-* List of alternative spellings (not sure if this is necessary if we have an URI)
-* URI
-
 ## Geographic Area
 
 (as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
@@ -121,7 +113,6 @@ Maybe some of the metadata above can go in here?
 ## Research Corpus
 
 * Name
-* Curator (or should I name it author?)
 * Date created
 
 ## Experimental Study
@@ -160,7 +151,7 @@ Maybe some of the metadata above can go in here?
 * Name
 * URI
 
-## Author
+## Person
 
 * Name
 * Date of birth
@@ -168,11 +159,6 @@ Maybe some of the metadata above can go in here?
 * URI
 
 ## Institution
-
-* Name
-* URI
-
-## Publisher
 
 * Name
 * URI
