@@ -149,7 +149,7 @@ Maybe some of the metadata above can go in here?
 ## Source
 
 * Title
-* Publisher
+* Lyrics (should lyrics go here?)
 * Date of publication
 * Editorial notes
 * Physical/Electronic
@@ -168,6 +168,11 @@ Maybe some of the metadata above can go in here?
 * URI
 
 ## Institution
+
+* Name
+* URI
+
+## Publisher
 
 * Name
 * URI
