@@ -9,25 +9,42 @@ which ones are and probably enforce them on the database.
 * Title
 * Alternative title
 * Subtitle
-* Composer (Could probably be another entity with an ID and a way to link all the alternative spellings)
-* Date of composition
-* Place of composition
 * Opus
-* Genre (I know that this is complicated but I figured I should add a field for it!)
-* Number of sections (maybe we could just calculate this with a query if necessary)
+* Religiosity (Should it just be religious/secular or should we specify a religion?)
+* Bibliographic identifiers
+
+## Genre
+
+* Name
+* UID
+
+## Composer
+
+* Name
+* Date of birth
+* Date of death
+* List of alternative spellings (not sure if this is necessary if we have an URI)
+* URI
+
+## Geographic Area (as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
+
+* Name
+* URI
 
 ## Section
 
 * Title
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
-* Length (in bars? Maybe bars does not apply to all kinds of music)
-* Instrumentation? (But this could also be represented by the instruments/voices of each part)
 
 ## Part
 
 * Title
-* Instrument/Voice
-* Length (in bars? Same problem as above)
+
+## Instrument/Voice
+
+* Name
+* URI
+* Hornbostel–Sachs Number (I know this is not universal but I thought it might be interesting to have?)
 
 ## Musical Instance
 
@@ -44,6 +61,23 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Version (i.e. XML version 1.0, MEI version 3.0)
 * Link to the file (URI?)
 * Encoding date
+
+## Audio File
+
+* File type
+* File size
+* Length
+* Date added
+* Added by
+* Version (i.e. XML version 1.0, MEI version 3.0)
+* Link to the file (URI?)
+* Encoding date
+
+## Audio Encoder
+
+* Software name
+* Software version
+* Configuration file (not too sure about this)
 
 ## Image
 
@@ -105,9 +139,25 @@ Maybe some of the metadata above can go in here?
 * Title
 * Publisher
 * Date of publication
-* Place of publication
 * Number of pages
 * Physical/Electronic
+
+## Notation Type
+
+* Name
+* URI
+
+## Author
+
+* Name
+* Date of birth
+* Date of death
+* URI
+
+## Institution
+
+* Name
+* URI
 
 ## Page
 
@@ -116,26 +166,18 @@ Maybe some of the metadata above can go in here?
 ## Archive
 
 * Title
-* Institution
-* Location
-* Link
+* URI
 
 ## Collection of Sources
 
 * Title
-* Author
 * Date of publication
-* Place of publication
-* Number of sources
 
 ## Validator
 
 * Software
 * Version
 * Configuration file (not too sure about this)
-* If it is a person we could add
-  * Name
-  * Institution
 
 References:
 
