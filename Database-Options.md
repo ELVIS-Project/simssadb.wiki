@@ -64,7 +64,7 @@
   * Not a good solution from a software engineering perspective
     * We would have to always use the OGM or have very careful future programmers
 
-* Meta-Graph validation
+* Meta-Graph validation (just an idea, not sure it can be done)
   * Neo4j generates a meta-graph (a graph of what the database looks like)
   * I'm currently exploring a way of having a "canonical" meta-graph that the database will validate against after every update (or every day if it's too computationally costly)
 
