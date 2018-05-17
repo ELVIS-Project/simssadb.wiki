@@ -63,6 +63,17 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Version (i.e. XML version 1.0, MEI version 3.0)
 * Link to the file (URI?)
 * Encoding date
+* Accidentals encoded (Y/N)
+* Real octave used (Y/N)
+* Tuning systems specified (Y/N)
+* Written for transposing instrument (Y/N)
+* Instrument specified (Y/N)
+* Tempo specified (Y/N)
+* Precise rhythmic information specified (Y/N)
+* Mensural notation (Y/N)
+* Steady tempo (Y/N)
+* Dynamic markings present (Y/N)
+* Performance markings present (Y/N)
 
 ## Audio File
 
