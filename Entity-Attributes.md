@@ -54,7 +54,7 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 
 * Title
 
-## Symbolic Music
+## Symbolic Music File
 
 * File type
 * File size
@@ -93,7 +93,7 @@ This is abstract, I'm not too sure which attributes to add. I understood it to b
 * Software version
 * Configuration file (not too sure about this)
 
-## Image
+## Image File
 
 * File type
 * File size
