@@ -31,7 +31,6 @@
   <neo4j://indiv#0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <neo4j://vocabulary#Composer> .
   <neo4j://indiv#0> <neo4j://vocabulary#uid> "7b20de889d4c4ef5827beecd73a7a7d3" .
   <neo4j://indiv#0> <neo4j://vocabulary#name> "Josquin Des Pres" .
-  <neo4j://indiv#0> <neo4j://vocabulary#uri> "https://www.wikidata.org/wiki/Q143100" .
   <neo4j://indiv#0> <neo4j://vocabulary#COMPOSED> <neo4j://indiv#328> .
   <neo4j://indiv#0> <neo4j://vocabulary#COMPOSED> <neo4j://indiv#324> .
   <neo4j://indiv#0> <neo4j://vocabulary#COMPOSED> <neo4j://indiv#316> .
