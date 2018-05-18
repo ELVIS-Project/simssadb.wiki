@@ -54,7 +54,7 @@
   :POST /rdf/cypher "<cypher query here>"
   ```
  
-  Again you can just make an HTTP request
+  Again you can just make an HTTP request:
 
   ```
   curl http://neo4j:test@localhost:7474/rdf/cypher -H accept:text/plain -d "<cypher query here>"
