@@ -57,5 +57,5 @@
   Again you can just make an HTTP request:
 
   ```
-  curl http://neo4j:test@localhost:7474/rdf/cypher -H accept:text/plain -d "<cypher query here>"
+  curl http://name:password@localhost:7474/rdf/cypher -H accept:text/plain -d "<cypher query here>"
   ```
