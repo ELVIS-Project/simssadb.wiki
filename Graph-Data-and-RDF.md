@@ -27,7 +27,6 @@
   ```
   Which would return:
   ```
-  <neo4j://indiv#0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <neo4j://vocabulary#Resource> .
   <neo4j://indiv#0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <neo4j://vocabulary#Composer> .
   <neo4j://indiv#0> <neo4j://vocabulary#uid> "7b20de889d4c4ef5827beecd73a7a7d3" .
   <neo4j://indiv#0> <neo4j://vocabulary#name> "Josquin Des Pres" .
