@@ -61,4 +61,5 @@
 References:
 
 [Building a Semantic Graph in Neo4j](https://jbarrasa.com/2016/04/06/building-a-semantic-graph-in-neo4j)
+
 [Neo4j is Your RDF Store](https://jbarrasa.com/2016/11/17/neo4j-is-your-rdf-store-part-1/)
