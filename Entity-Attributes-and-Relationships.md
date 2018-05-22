@@ -155,8 +155,11 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Extracted Feature ``FEATURE_OF`` Symbolic Music
 * Research Corpus ``CONTAINS`` Symbolic Music
 * Symbolic Music ``NOTATED_IN`` Notation Type
+* Validator ``VALIDATES`` Symbolic Music
 
 ## Audio File
+
+### Attributes
 
 * File type
 * File size
@@ -170,7 +173,17 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Date added
 * Added by
 
+### Relationships
+
+* Audio File ``MANIFESTS`` Musical Instance
+* Audio File ``ENCODED_WITH`` Symbolic Encoder
+* Extracted Feature ``FEATURE_OF`` Audio File
+* Research Corpus ``CONTAINS`` Audio File
+* Validator ``VALIDATES`` Audio File
+
 ## Audio Encoder
+
+### Attributes
 
 * Software name
 * Software version
@@ -178,6 +191,11 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Audio File ``ENCODED_WITH`` Audio Encoder
+* Source ``ENCODED_WITH`` Audio Encoder
 
 ## Image File
 
