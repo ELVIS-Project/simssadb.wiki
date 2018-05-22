@@ -1,10 +1,11 @@
-# Entity Attributes
+# Entity Attributes and Relationships
 
-The following are ideas for the attributes of each entity. There are no relationships specified, i.e. a musical work containing
-a section. Those relationships are already defined in the [Entity Relationship Model.](https://ddmal.teamwork.com/#files/4093488) Not all of these fields are mandatory, but we could decide on
-which ones are and probably enforce them on the database.
+
+The following are ideas for the attributes and relationships of each entity. Not all of these fields are mandatory, but we could decide on which ones are and probably enforce them on the database.
 
 ## Musical Work
+
+### Attributes
 
 * Title
 * Alternative title
@@ -16,12 +17,28 @@ which ones are and probably enforce them on the database.
 * Date added
 * Added by
 
+### Relationships
+
+* Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
+* Composer ``COMPOSED`` Musical Work (Many-to-many, i.e., a work can be attributed to many composers)
+* Musical Work ``COMPOSED_AT`` Geographic Area (One-to-many)
+* Musical Work ``INSTANTIATES`` Musical Instance
+* Section ``PART_OF`` Musical Work
+* Part ``PART_OF`` Musical Work
+
 ## Genre
+
+### Attributes
 
 * Name
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
+
 
 ## Geographic Area
 
