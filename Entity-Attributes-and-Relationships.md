@@ -22,7 +22,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
 * Composer ``COMPOSED`` Musical Work (Many-to-many, i.e., a work can be attributed to many composers)
 * Musical Work ``COMPOSED_AT`` Geographic Area (One-to-many)
-* Musical Work ``INSTANTIATES`` Musical Instance
+* Musical Instance ``INSTANTIATES`` Musical Work
 * Section ``PART_OF`` Musical Work
 * Part ``PART_OF`` Musical Work
 
@@ -60,18 +60,35 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Section
 
+### Attributes
+
 * Title
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
 * URI
 * Date added
 * Added by
 
+### Relationships
+
+* Section ``PART_OF`` Musical Work
+* Part ``PART_OF`` Section
+* Musical Instance ``INSTANTIATES`` Section
+
 ## Part
+
+### Attributes
 
 * Title
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Part ``PART_OF`` Musical Section
+* Part ``PART_OF`` Section
+* Musical Instance ``INSTANTIATES`` Part
+* Part ``WRITTEN_FOR`` Instrument/Voice
 
 ## Instrument/Voice
 
