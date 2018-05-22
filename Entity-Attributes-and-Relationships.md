@@ -90,6 +90,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Section ``PART_OF`` Musical Work
 * Part ``PART_OF`` Section
 * Musical Instance ``INSTANTIATES`` Section
+* Person ``COMPOSED`` Section
 
 ## Part
 
@@ -106,6 +107,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Part ``PART_OF`` Section
 * Musical Instance ``INSTANTIATES`` Part
 * Part ``WRITTEN_FOR`` Instrument/Voice
+* Person ``COMPOSED`` Part
 
 ## Instrument/Voice
 
@@ -169,7 +171,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Relationships
 
 * Symbolic Music File ``MANIFESTS`` Musical Instance
-* Symbolic Music File ``ENCODED_WITH`` Software
+* Symbolic Music File ``ENCODED_WITH`` Encoder
 * Extracted Feature ``FEATURE_OF`` Symbolic Music File
 * Research Corpus ``CONTAINS`` Symbolic Music File
 * Symbolic Music File ``NOTATED_IN`` Notation Type
@@ -194,7 +196,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Relationships
 
 * Audio File ``MANIFESTS`` Musical Instance
-* Audio File ``ENCODED_WITH`` Software
+* Audio File ``ENCODED_WITH`` Encoder
 * Extracted Feature ``FEATURE_OF`` Audio File
 * Research Corpus ``CONTAINS`` Audio File
 * Validator ``VALIDATES`` Audio File
@@ -222,7 +224,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-* Image File ``ENCODED_WITH`` Software
+* Image File ``ENCODED_WITH`` Encoder
 * Image File ``IMAGE_OF`` Page
 * Image File ``MANIFESTS`` Musical Instance
 
@@ -296,7 +298,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-* Source ``ENCODED_WITH`` Software
+* Source ``ENCODED_WITH`` Encoder
 * Page ``BELONGS_TO`` Source
 * Source ``PART_OF`` Collection Of Sources
 * Source ``PART_OF`` Archive
@@ -336,7 +338,9 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Person ``CONTRIBUTED_TO`` Experimental Study
 * Person ``PUBLISHED`` Source
 * Person ``ASSOCIATED_WITH`` Institution
-* Person ``IS`` Validator
+* Validator ``IS`` Person
+* Encoder ``IS`` Person
+* User ``IS`` Person
 
 ## Institution
 
@@ -400,9 +404,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Attributes
 
-* Software
-* Version
-* Configuration file (not too sure about this)
+* Name
 * URI
 * Date added (internal, will be generated automatically)
 * Added by
@@ -415,6 +417,25 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Validator ``VALIDATES`` Audio File
 * Validator ``IS`` Person
 * Validator ``IS`` Software
+
+## Encoder
+
+### Attributes
+
+* Name
+* URI
+* Workflow (can it just be a string describing how it was done or should we have a more strict way of representing this?)
+* Date added (internal, will be generated automatically)
+* Added by
+
+### Relationships
+
+* Symbolic Music File ``ENCODED_WITH`` Encoder
+* Audio File ``ENCODED_WITH`` Encoder
+* Image File ``ENCODED_WITH`` Encoder
+* Source ``ENCODED_WITH`` Encoder
+* Encoder ``IS`` Person
+* Encoder ``IS`` Software
 
 ## Software
 
@@ -429,12 +450,9 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-* Symbolic Music File ``ENCODED_WITH`` Software
-* Audio File ``ENCODED_WITH`` Software
-* Image File ``ENCODED_WITH`` Software
-* Extracted Feature ``EXTRACTED_WITH`` Software
 * Validator ``IS`` Software
-* Source ``ENCODED_WITH`` Software
+* Encoder ``IS`` Software
+* Extracted Feature ``EXTRACTED_WITH`` Software
 
 ## User
 
@@ -446,8 +464,8 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-Should we relate user with a Person? For instance what if a User is also a researcher that has performed an Experimental Study?
 
+* User ``IS`` Person
 * Any attribute that is called "Added by" should reference a user (this will happen automatically)
 * User ``ASSOCIATED_WITH`` Institution
 
