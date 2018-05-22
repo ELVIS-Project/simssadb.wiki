@@ -322,11 +322,11 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Source ``ENCODED_WITH`` Software
 * Page ``BELONGS_TO`` Source
-* Source ``PUBLISHED_BY`` Person (could sources be published by institutions as well?)
 * Source ``PART_OF`` Collection Of Sources
 * Source ``PART_OF`` Archive
 * Source ``SOURCE_OF`` Musical Instance
 * Validator ``VALIDATES`` Source
+* Person ``PUBLISHED`` Source (Do we distinguish between authored/edited/published a source? Can institutions publish sources)
 
 ## Notation Type
 
@@ -339,7 +339,11 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ### Relationships
 
+* Symbolic Music File ``NOTATED_IN`` Notation Type
+
 ## Person
+
+### Attributes
 
 * Name
 * Date of birth
@@ -347,6 +351,15 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Person ``COMPOSED`` Musical Work
+* Person ``CREATED`` Research Corpus
+* Person ``CREATED`` Experimental Study
+* Person ``CONTRIBUTED_TO`` Experimental Study
+* Person ``PUBLISHED`` Source
+* Person ``ASSOCIATED_WITH`` Institution
 
 ## Institution
 
