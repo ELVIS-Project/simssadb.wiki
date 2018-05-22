@@ -125,6 +125,8 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Symbolic Music File
 
+### Attributes
+
 * File type
 * File size
 * Date added
@@ -145,6 +147,14 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Symbolic Music ``MANIFESTS`` Musical Instance
+* Symbolic Music ``ENCODED_WITH`` Symbolic Encoder
+* Extracted Feature ``FEATURE_OF`` Symbolic Music
+* Research Corpus ``CONTAINS`` Symbolic Music
+* Symbolic Music ``NOTATED_IN`` Notation Type
 
 ## Audio File
 
