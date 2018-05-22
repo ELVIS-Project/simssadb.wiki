@@ -20,7 +20,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Relationships
 
 * Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
-* Composer ``COMPOSED`` Musical Work (Many-to-many, i.e., a work can be attributed to many composers)
+* Person ``COMPOSED`` Musical Work (Many-to-many, i.e., a work can be attributed to many composers)
 * Musical Work ``COMPOSED_AT`` Geographic Area
 * Musical Instance ``INSTANTIATES`` Musical Work
 * Section ``PART_OF`` Musical Work
@@ -54,7 +54,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Geographic Area ``PART_OF`` Geographic Area
 * Musical Work ``COMPOSED_AT`` Geographic Area
-* Composer ``BORN_IN`` Geographic Area
+* Person ``BORN_IN`` Geographic Area
 * Institution ``LOCATED_AT`` Geographic Area
 
 ## Section
@@ -243,12 +243,25 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Research Corpus
 
+### Attributes
+
 * Name
 * URI
 * Date added
 * Added by
 
+### Relationships
+
+* Research Corpus ``USED_IN`` Experimental Study
+* Research Corpus ``CONTAINS`` Symbolic Music File
+* Research Corpus ``CONTAINS`` Audio File
+* Research Corpus ``CONTAINS`` Image File
+* Research Corpus ``CONTAINS`` Extracted Feature
+* Person ``CREATED`` Research Corpus
+
 ## Experimental Study
+
+### Attributes
 
 * Title
 * Date performed
@@ -258,6 +271,13 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Person ``CREATED`` Experimental Study
+* Person ``CONTRIBUTED_TO`` Experimental Study
+* Experimental Study ``USES`` Research Corpus
+* Experimental Study ``ASSOCIATED_WITH`` Institution
 
 ## Extracted Feature
 
