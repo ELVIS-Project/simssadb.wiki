@@ -21,7 +21,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
 * Composer ``COMPOSED`` Musical Work (Many-to-many, i.e., a work can be attributed to many composers)
-* Musical Work ``COMPOSED_AT`` Geographic Area (One-to-many)
+* Musical Work ``COMPOSED_AT`` Geographic Area
 * Musical Instance ``INSTANTIATES`` Musical Work
 * Section ``PART_OF`` Musical Work
 * Part ``PART_OF`` Musical Work
@@ -38,7 +38,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Relationships
 
 * Musical Work ``IS_OF`` Genre (Should we allow a work to be of multiple genres?)
-
 
 ## Geographic Area
 
@@ -92,20 +91,37 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Instrument/Voice
 
+### Attributes
+
 * Name
 * URI
 * Hornbostel–Sachs Number (I know this is not universal but I thought it might be interesting to have?)
 * Date added
 * Added by
 
+### Relationships
+
+* Part ``WRITTEN_FOR`` Instrument/Voice
+* Symbolic Music ``CONTAINS`` Instrument/Voice (not too sure about the name of this relationship)
+
 ## Musical Instance
 
-This is abstract, I'm not too sure which attributes to add. I understood it to be a connector between musical work, image or symbolic file and source
+### Attributes
 
 * Title
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Musical Instance ``INSTANTIATES`` Musical Work
+* Musical Instance ``INSTANTIATES`` Section
+* Musical Instance ``INSTANTIATES`` Part
+* Source ``SOURCE_OF`` Musical Instance
+* Symbolic Music ``MANIFESTS`` Musical Instance
+* Image ``MANIFESTS`` Musical Instance
+* Audio File ``MANIFESTS`` Musical Instance
 
 ## Symbolic Music File
 
