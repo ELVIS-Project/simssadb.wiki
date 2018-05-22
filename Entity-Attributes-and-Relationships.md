@@ -12,8 +12,10 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Opus
 * Religiosity (Should it just be religious/secular or should we specify a religion?)
 * Bibliographic identifiers
+* Range date composed (maybe this should go in the ``COMPOSED`` relationship between person and musical work)
+* Range date published (maybe this should go in the ``PUBLISHED`` relationship between person and musical work)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -31,7 +33,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -44,14 +46,31 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
 
-(as in the [DIAMM model](https://ddmal.teamwork.com/#files/4091426?v=1), we define a recursive relationship in which a geographic area can contain another geographic area an so on)
+As in the [DIAMM model](https://ddmal.teamwork.com/#files/4091426?v=1), we define a recursive relationship in which a geographic area can contain another geographic area an so on
 
 * Geographic Area ``PART_OF`` Geographic Area
+* Musical Work ``COMPOSED_AT`` Geographic Area
+* Person ``BORN_IN`` Geographic Area
+* Institution ``LOCATED_IN`` Geographic Area
+
+## Alternative Encoding for Geographical Area
+
+This way would be easier to query but might cause problems for corner cases (i.e. country does not exist anymore, we don't know the city where the composer was born, just the country, etc)
+Also people might disagree as to what constitutes a region (but that would also be a problem with the other approach I think)
+
+### Attributes
+
+* City
+* Region
+* Country
+
+### Relationships
+
 * Musical Work ``COMPOSED_AT`` Geographic Area
 * Person ``BORN_IN`` Geographic Area
 * Institution ``LOCATED_IN`` Geographic Area
@@ -63,7 +82,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Title
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -78,7 +97,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Title
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -95,7 +114,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Name
 * URI
 * Hornbostel–Sachs Number (I know this is not universal but I thought it might be interesting to have?)
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -109,7 +128,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Title
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -128,7 +147,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * File type
 * File size
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 * Version (i.e. XML version 1.0, MEI version 3.0)
 * Encoding date
@@ -144,7 +163,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Dynamic markings present (Y/N)
 * Performance markings present (Y/N)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -163,13 +182,13 @@ The following are ideas for the attributes and relationships of each entity. Not
 * File type
 * File size
 * Length
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 * Version (i.e. FLAC version 1.3.2)
 * Recording date
 * Encoding date
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -186,7 +205,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * File type
 * File size
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 * Color mode
 * Date created
@@ -198,7 +217,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Spatial resolution (in ppi, pixels per inch)
 * Encoding date
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -213,7 +232,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -235,7 +254,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Date published
 * Link to study
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -252,7 +271,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Name
 * Value (encoded as an array)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -272,7 +291,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Physical/Electronic
 * Language (can sources be in more than one language?)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -291,7 +310,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -303,10 +322,10 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Attributes
 
 * Name
-* Date of birth
-* Date of death
+* Range date of birth
+* Range date of death
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -323,7 +342,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -338,7 +357,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Page number
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -353,7 +372,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Title
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -369,7 +388,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Title
 * Date of publication
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -385,7 +404,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Version
 * Configuration file (not too sure about this)
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
@@ -405,7 +424,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Version
 * Configuration file
 * URI
-* Date added
+* Date added (internal, will be generated automatically)
 * Added by
 
 ### Relationships
