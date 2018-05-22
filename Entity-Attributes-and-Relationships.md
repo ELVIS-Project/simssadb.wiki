@@ -307,6 +307,8 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Source
 
+### Attributes
+
 * Title
 * Date of publication
 * Editorial notes
@@ -316,12 +318,26 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Date added
 * Added by
 
+### Relationships
+
+* Source ``ENCODED_WITH`` Software
+* Page ``BELONGS_TO`` Source
+* Source ``PUBLISHED_BY`` Person (could sources be published by institutions as well?)
+* Source ``PART_OF`` Collection Of Sources
+* Source ``PART_OF`` Archive
+* Source ``SOURCE_OF`` Musical Instance
+* Validator ``VALIDATES`` Source
+
 ## Notation Type
+
+### Attributes
 
 * Name
 * URI
 * Date added
 * Added by
+
+### Relationships
 
 ## Person
 
