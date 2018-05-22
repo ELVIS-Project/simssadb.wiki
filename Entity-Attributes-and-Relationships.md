@@ -150,12 +150,12 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ### Relationships
 
-* Symbolic Music ``MANIFESTS`` Musical Instance
-* Symbolic Music ``ENCODED_WITH`` Symbolic Encoder
-* Extracted Feature ``FEATURE_OF`` Symbolic Music
-* Research Corpus ``CONTAINS`` Symbolic Music
-* Symbolic Music ``NOTATED_IN`` Notation Type
-* Validator ``VALIDATES`` Symbolic Music
+* Symbolic Music File ``MANIFESTS`` Musical Instance
+* Symbolic Music File ``ENCODED_WITH`` Symbolic Encoder
+* Extracted Feature ``FEATURE_OF`` Symbolic Music File
+* Research Corpus ``CONTAINS`` Symbolic Music File
+* Symbolic Music File ``NOTATED_IN`` Notation Type
+* Validator ``VALIDATES`` Symbolic Music File
 
 ## Audio File
 
@@ -281,12 +281,20 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Extracted Feature
 
+### Attributes
+
 * Name
 * Value (encoded as an array)
 * Extractor software (maybe this could also be an entity and would similar attributes to both encoder entities)
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Extracted Feature ``FEATURE_OF`` Symbolic Music File
+* Extracted Feature ``FEATURE_OF`` Audio File
+* Research Corpus ``CONTAINS`` Extracted Feature
 
 ## Symbolic Encoder
 
@@ -300,7 +308,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 ## Source
 
 * Title
-* Lyrics (should lyrics go here?)
 * Date of publication
 * Editorial notes
 * Physical/Electronic
