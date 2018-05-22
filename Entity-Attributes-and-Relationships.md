@@ -42,11 +42,21 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Geographic Area
 
-(as in the DIAMM model, we could define a recursive relationship here in which a geographic area can contain another geographic area an so on)
+### Attributes
+
 * Name
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+(as in the [DIAMM model](https://ddmal.teamwork.com/#files/4091426?v=1), we define a recursive relationship in which a geographic area can contain another geographic area an so on)
+
+* Geographic Area ``PART_OF`` Geographic Area
+* Musical Work ``COMPOSED_AT`` Geographic Area
+* Composer ``BORN_IN`` Geographic Area
+* Institution ``LOCATED_AT`` Geographic Area
 
 ## Section
 
