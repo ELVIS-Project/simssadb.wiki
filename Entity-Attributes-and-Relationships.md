@@ -150,7 +150,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Relationships
 
 * Symbolic Music File ``MANIFESTS`` Musical Instance
-* Symbolic Music File ``ENCODED_WITH`` Symbolic Encoder
+* Symbolic Music File ``ENCODED_WITH`` Software
 * Extracted Feature ``FEATURE_OF`` Symbolic Music File
 * Research Corpus ``CONTAINS`` Symbolic Music File
 * Symbolic Music File ``NOTATED_IN`` Notation Type
@@ -175,26 +175,10 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Relationships
 
 * Audio File ``MANIFESTS`` Musical Instance
-* Audio File ``ENCODED_WITH`` Symbolic Encoder
+* Audio File ``ENCODED_WITH`` Software
 * Extracted Feature ``FEATURE_OF`` Audio File
 * Research Corpus ``CONTAINS`` Audio File
 * Validator ``VALIDATES`` Audio File
-
-## Audio Encoder
-
-### Attributes
-
-* Software name
-* Software version
-* Configuration file (not too sure about this)
-* URI
-* Date added
-* Added by
-
-### Relationships
-
-* Audio File ``ENCODED_WITH`` Audio Encoder
-* Source ``ENCODED_WITH`` Audio Encoder
 
 ## Image File
 
@@ -219,26 +203,9 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ### Relationships
 
-* Image File ``ENCODED_WITH`` Image Encoder
+* Image File ``ENCODED_WITH`` Software
 * Image File ``IMAGE_OF`` Page
 * Image File ``MANIFESTS`` Musical Instance
-
-## Image Encoder
-
-### Attributes
-
-* Software name
-* Software version
-* Configuration file (not too sure about this)
-* URI
-* Date added
-* Added by
-
-### Relationships
-
-* Image File ``ENCODED_WITH`` Image Encoder
-* Page ``ENCODED_WITH`` Image Encoder (this seems redundant)
-* Source ``ENCODED_WITH`` Image Encoder
 
 ## Research Corpus
 
@@ -284,7 +251,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 * Name
 * Value (encoded as an array)
-* Extractor software (maybe this could also be an entity and would similar attributes to both encoder entities)
 * URI
 * Date added
 * Added by
@@ -294,15 +260,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Extracted Feature ``FEATURE_OF`` Symbolic Music File
 * Extracted Feature ``FEATURE_OF`` Audio File
 * Research Corpus ``CONTAINS`` Extracted Feature
-
-## Symbolic Encoder
-
-* Software
-* Version
-* Configuration file (not too sure about this)
-* URI
-* Date added
-* Added by
+* Extracted Feature ``EXTRACTED_WITH`` Software (make sure that this is on the table and part of the primary key)
 
 ## Source
 
@@ -359,6 +317,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Person ``CONTRIBUTED_TO`` Experimental Study
 * Person ``PUBLISHED`` Source
 * Person ``ASSOCIATED_WITH`` Institution
+* Person ``IS`` Validator
 
 ## Institution
 
@@ -420,12 +379,58 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Validator
 
+### Attributes
+
 * Software
 * Version
 * Configuration file (not too sure about this)
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Validator ``VALIDATES`` Source
+* Validator ``VALIDATES`` Symbolic Music File
+* Validator ``VALIDATEES`` Image File
+* Validator ``VALIDATES`` Audio File
+* Validator ``IS`` Person
+* Validator ``IS`` Software
+
+## Software
+
+### Attributes
+
+* Name
+* Version
+* Configuration file
+* URI
+* Date added
+* Added by
+
+### Relationships
+
+* Symbolic Music File ``ENCODED_WITH`` Software
+* Audio File ``ENCODED_WITH`` Software
+* Image File ``ENCODED_WITH`` Software
+* Extracted Feature ``EXTRACTED_WITH`` Software
+* Validator ``IS`` Software
+* Source ``ENCODED_WITH`` Software
+
+## User
+
+### Attributes
+
+* Name
+* Username
+* Date joined
+
+### Relationships
+
+Should we relate user with a Person? For instance what if a User is also a researcher that has performed an Experimental Study?
+
+* Any attribute that is called "Added by" should reference a user (this will happen automatically)
+* User ``ASSOCIATED_WITH`` Institution
 
 References:
 
