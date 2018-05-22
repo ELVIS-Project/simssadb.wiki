@@ -226,11 +226,20 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Image Encoder
 
-Maybe some of the metadata above can go in here?
+### Attributes
 
 * Software name
 * Software version
 * Configuration file (not too sure about this)
+* URI
+* Date added
+* Added by
+
+### Relationships
+
+* Image File ``ENCODED_WITH`` Image Encoder
+* Page ``ENCODED_WITH`` Image Encoder (this seems redundant)
+* Source ``ENCODED_WITH`` Image Encoder
 
 ## Research Corpus
 
