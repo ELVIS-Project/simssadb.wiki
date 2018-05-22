@@ -1,6 +1,5 @@
 # Entity Attributes and Relationships
 
-
 The following are ideas for the attributes and relationships of each entity. Not all of these fields are mandatory, but we could decide on which ones are and probably enforce them on the database.
 
 ## Musical Work
@@ -55,7 +54,7 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Geographic Area ``PART_OF`` Geographic Area
 * Musical Work ``COMPOSED_AT`` Geographic Area
 * Person ``BORN_IN`` Geographic Area
-* Institution ``LOCATED_AT`` Geographic Area
+* Institution ``LOCATED_IN`` Geographic Area
 
 ## Section
 
@@ -367,6 +366,12 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Person ``ASSOCIATED_WITH`` Institution
+* Institution ``LOCATED_AT`` Geographic Area
+* Archive ``PART_OF`` Institution
 
 ## Page
 
