@@ -199,6 +199,8 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Image File
 
+### Attributes
+
 * File type
 * File size
 * Date added
@@ -215,6 +217,12 @@ The following are ideas for the attributes and relationships of each entity. Not
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Image File ``ENCODED_WITH`` Image Encoder
+* Image File ``IMAGE_OF`` Page
+* Image File ``MANIFESTS`` Musical Instance
 
 ## Image Encoder
 
