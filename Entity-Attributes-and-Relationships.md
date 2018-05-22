@@ -375,25 +375,48 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ## Page
 
+### Attributes
+
 * Page number
 * URI
 * Date added
 * Added by
 
+### Relationships
+
+* Page ``ENCODED_WITH`` Software
+* Page ``PART_OF`` Source
+* Image File ``IMAGE_OF`` Page
+
 ## Archive
+
+### Attributes
 
 * Title
 * URI
 * Date added
 * Added by
 
+### Relationships
+
+* Archive ``PART_OF`` Instititution
+* Source  ``PART_OF`` Archive
+* Collection of Sources ``PART_OF`` Archive
+
 ## Collection of Sources
+
+### Attributes
 
 * Title
 * Date of publication
 * URI
 * Date added
 * Added by
+
+### Relationships
+
+* Collection of Sources ``PART_OF`` Archive
+* Source ``PART_OF`` Archive
 
 ## Validator
 
