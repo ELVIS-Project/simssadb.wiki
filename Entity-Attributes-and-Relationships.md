@@ -298,7 +298,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-* Source ``ENCODED_WITH`` Encoder
+* Source ``ENCODED_BY`` Encoder
 * Page ``BELONGS_TO`` Source
 * Source ``PART_OF`` Collection Of Sources
 * Source ``PART_OF`` Archive
@@ -408,6 +408,8 @@ Also people might disagree as to what constitutes a region (but that would also 
 * URI
 * Date added (internal, will be generated automatically)
 * Added by
+* Configuration File
+* Workflow
 
 ### Relationships
 
@@ -426,6 +428,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * URI
 * Workflow (can it just be a string describing how it was done or should we have a more strict way of representing this?)
 * Date added (internal, will be generated automatically)
+* Configuration File
 * Added by
 
 ### Relationships
@@ -433,7 +436,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Symbolic Music File ``ENCODED_WITH`` Encoder
 * Audio File ``ENCODED_WITH`` Encoder
 * Image File ``ENCODED_WITH`` Encoder
-* Source ``ENCODED_WITH`` Encoder
+* Source ``ENCODED_BY`` Encoder
 * Encoder ``IS`` Person
 * Encoder ``IS`` Software
 
@@ -443,7 +446,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 * Name
 * Version
-* Configuration file
 * URI
 * Date added (internal, will be generated automatically)
 * Added by
