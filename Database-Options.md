@@ -59,6 +59,25 @@
     * i.e., it does not have any relationships not defined in the ontology
   * The procedure would check that the relationships being entered conform to the ontology rather than checking for every possible wrong relationship, which is an exponential time problem
 
+* Cypher query that validates against an imported ontology
+  * Checks for consistency after data is added
+  * Generic
+  * Easy(ish) to implement
+  * Slow for large graphs
+
+
+* Java server side stored procedure
+  * Checks for consistency after data is added
+  * Generic
+  * More difficult to implement
+  * Faster than the option above
+
+* Transaction level consistency checking
+  * Won't let a transaction (adding/deleting/updating) happen if it breaks an ontology "rule"
+  * More difficult to implement
+  * Allows us to expose a ‘consistency-protected’ Cypher HTTP endpoint and invoke it from the client
+
+
 * Python code
   * The OGM driver enforces (on the Python level) the cardinality and existence of relationships
   * Not a good solution from a software engineering perspective
@@ -161,3 +180,4 @@ return w, p, c, com
 
 [What are the Benefits of Graph Databases in Data Warehousing?](https://sonra.io/2017/06/12/benefits-graph-databases-data-warehousing/)
 [Graph Databases: Their Power and Limitations](https://link.springer.com/content/pdf/10.1007%2F978-3-319-24369-6_5.pdf)
+[Building a Semantic Graph in Neo4J](https://jbarrasa.com/2016/04/06/building-a-semantic-graph-in-neo4j)
