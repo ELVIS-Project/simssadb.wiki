@@ -14,3 +14,8 @@
 * Editorial notes in a source, collection of sources or both?
 * Representing workflows
 * **How to represent and store provenance "chains"?**
+
+---
+
+* The meaning of ``NULL``
+  * Since our data is heterogeneous, we need to have a convention on how to distinguish values that could exist but are missing (i.e. user enters a musical work without a date composed) vs. values that are not applicable (i.e. if we had a key signature field, it would not a apply to a medieval work)
