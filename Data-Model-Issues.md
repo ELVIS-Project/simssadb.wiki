@@ -24,6 +24,4 @@ Since our data is heterogeneous, we need to have a convention on how to distingu
 This seems to be a bit of an open problem, and even the father of relational databases [thinks](https://en.wikipedia.org/wiki/Null_(SQL)) that "the ISO SQL implementation of Null is the subject of criticism, debate and calls for change. In The Relational Model for Database Management: Version 2, Codd suggested that the SQL implementation of Null was flawed and should be replaced by two distinct Null-type markers. The markers he proposed were to stand for "Missing but Applicable" and "Missing but Inapplicable", known as A-values and I-values, respectively. Codd's recommendation, if accepted, would have required the implementation of a four-valued logic in SQL."
 
 
-The best solution for me right now would be to have conventions on what ``NULL`` is
-   * We could decide that ``NULL`` means that the information is applicable but missing
-   * And then have conventions to indicate that the data is not applicable (for instance a blank string for textual fields or a -1 for numeric fields)
+The best solution for me right now would be to have conventions on what ``NULL`` is. We could decide that ``NULL`` means that the information is applicable but missing, and then have conventions to indicate that the data is not applicable (for instance a blank string for textual fields or a -1 for numeric fields). I know that creating our own conventions is not ideal but the distinction is important, and as far as I know there is no standard way of doing it.
