@@ -17,5 +17,16 @@
 
 ---
 
-* The meaning of ``NULL``
-  * Since our data is heterogeneous, we need to have a convention on how to distinguish values that could exist but are missing (i.e. user enters a musical work without a date composed) vs. values that are not applicable (i.e. if we had a key signature field, it would not a apply to a medieval work)
+## The meaning of ``NULL``
+
+Since our data is heterogeneous, we need to have a convention on how to distinguish values that could exist but are missing (i.e. user enters a musical work without a date composed) vs. values that are not applicable (i.e. if we had a key signature field, it would not a apply to a medieval work, or a specific work does not belong to any opus but we still have a field for opus)
+
+This seems to be a bit of an open problem, and even the father of relational databases thinks that "the ISO SQL implementation of Null is the subject of criticism, debate and calls for change. In The Relational Model for Database Management: Version 2, Codd suggested that the SQL implementation of Null was flawed and should be replaced by two distinct Null-type markers. The markers he proposed were to stand for "Missing but Applicable" and "Missing but Inapplicable", known as A-values and I-values, respectively. Codd's recommendation, if accepted, would have required the implementation of a four-valued logic in SQL."[^1] 
+
+
+The best solution for me right now would be to have conventions on what ``NULL`` is
+   * We could decide that ``NULL`` means that the information is applicable but missing
+   * And then have conventions to indicate that the data is not applicable (for instance a blank string for textual fields or a -1 for numeric fields)
+  
+
+[^1]: [Wikipedia article on Null in SQL0[https://en.wikipedia.org/wiki/Null_(SQL)]
