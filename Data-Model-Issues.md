@@ -25,3 +25,9 @@ This seems to be a bit of an open problem, and even the father of relational dat
 
 
 The best solution for me right now would be to have conventions on what ``NULL`` is. We could decide that ``NULL`` means that the information is applicable but missing, and then have conventions to indicate that the data is not applicable (for instance a blank string for textual fields or a ``NaN`` for numeric fields). Or we could do it the other way around and decide the ``NULL`` means not applicable and have conventions for values that are applicable but missing. I know that creating our own conventions is not ideal but the distinction is important, and as far as I know there is no standard way of doing it.
+
+---
+
+## Where did you get this information?
+
+Since we want to keep track of where the information inserted in the database comes from, almost every attribute needs a "meta-attribute" that specifies the origin of this information. A possible solution would be to make those attributes of a composite type, so that we can have a field with two values, the data we need (title, date, etc) and where it came from.
