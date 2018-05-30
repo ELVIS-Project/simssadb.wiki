@@ -26,6 +26,9 @@ This seems to be a bit of an open problem, and even the father of relational dat
 
 The best solution for me right now would be to have conventions on what ``NULL`` is. We could decide that ``NULL`` means that the information is applicable but missing, and then have conventions to indicate that the data is not applicable (for instance a blank string for textual fields or a ``NaN`` for numeric fields). Or we could do it the other way around and decide the ``NULL`` means not applicable and have conventions for values that are applicable but missing. I know that creating our own conventions is not ideal but the distinction is important, and as far as I know there is no standard way of doing it.
 
+Another (possibly horrible) solution would be to have a set of attributes that the entity "should" have, and then a column of JSON or hstore type that we can use to keep key-value pairs for any "extra" data regarding the entity.
+Since we can pretty much do whatever we want with key-value pairs, such a column can and will look different for different rows. This is messy but it gets around some of the complexity of defining what ``NULL`` is. In this solution if we add to the key-value field only the keys and values to represent what we need. For example for we can add ``religiosity : secular`` and ``mode : Dorian`` to a certain work. However, this is lacks structure and since our data is heterogeneous the set of attributes that every entity "should" have would be relatively small, and we lose some of the control over the schema.
+
 ---
 
 ## Where did you get this information?
