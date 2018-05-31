@@ -1,5 +1,7 @@
 # Data Model Issues
 
+## General Issues
+
 * Placing some information in relationships instead of entities
   * i.e. Rage date composed in the ``COMPOSED`` relationship as opposed to in the Musical Work entity
   * That is the "best" way to do it in a relational and graph database but it makes it harder to export to RDF
@@ -14,8 +16,11 @@
 * Editorial notes in a source, collection of sources or both?
 * Representing workflows
 * **How to represent and store provenance "chains"?**
-
----
+* Keeping track of multiple titles and the language of the title
+* Keeping track of different spellings of a person's name
+* Adding lyrics to works
+* Multiple roles for creators
+* Every field must have provenance
 
 ## The meaning of ``NULL``
 
@@ -28,8 +33,6 @@ The best solution for me right now would be to have conventions on what ``NULL``
 
 Another (possibly horrible) solution would be to have a set of attributes that the entity "should" have, and then a column of JSON or hstore type that we can use to keep key-value pairs for any "extra" data regarding the entity.
 Since we can pretty much do whatever we want with key-value pairs, such a column can and will look different for different rows. This is messy but it gets around some of the complexity of defining what ``NULL`` is. In this solution if we add to the key-value field only the keys and values to represent what we need. For example for we can add ``religiosity : secular`` and ``mode : Dorian`` to a certain work. However, this is lacks structure and since our data is heterogeneous the set of attributes that every entity "should" have would be relatively small, and we lose some of the control over the schema.
-
----
 
 ## Where did you get this information?
 
