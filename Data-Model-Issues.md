@@ -34,3 +34,5 @@ Since we can pretty much do whatever we want with key-value pairs, such a column
 ## Where did you get this information?
 
 Since we want to keep track of where the information inserted in the database comes from, almost every attribute needs a "meta-attribute" that specifies the origin of this information. A possible solution would be to make those attributes of a composite type, so that we can have a field with two values, the data we need (title, date, etc) and where it came from.
+
+Another possible solution that Andrew suggested is that for every table we have a "sister" provenance table with the same number of columns, but instead of having data in the column we have the provenance information, and those tables are mapped one-to-one (i.e. every row in a data table maps to exactly one row in its sister provenance table and vice-versa)
