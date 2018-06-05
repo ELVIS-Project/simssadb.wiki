@@ -14,7 +14,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 * Bibliographic identifiers
 * Range date composed (maybe this should go in the ``COMPOSED`` relationship between person and musical work)
 * Range date published (maybe this should go in the ``PUBLISHED`` relationship between person and musical work)
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -32,7 +31,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Attributes
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -45,7 +43,6 @@ The following are ideas for the attributes and relationships of each entity. Not
 ### Attributes
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -81,7 +78,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 * Title
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -97,7 +93,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Title
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -114,8 +109,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Name
-* URI
-* Hornbostel–Sachs Number (I know this is not universal but I thought it might be interesting to have?)
+* Category (i.e. String, Percussion... We should add this automatically)
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -129,7 +123,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Title
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -164,7 +157,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Steady tempo (Y/N)
 * Dynamic markings present (Y/N)
 * Performance markings present (Y/N)
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -189,7 +181,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Version (i.e. FLAC version 1.3.2)
 * Recording date
 * Encoding date
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -218,7 +209,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Pixel array (Pixel width vs height)
 * Spatial resolution (in ppi, pixels per inch)
 * Encoding date
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -233,7 +223,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -255,7 +244,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Published (Y/N)
 * Date published
 * Link to study
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -272,7 +260,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 * Name
 * Value (encoded as an array)
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -292,7 +279,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Editorial notes
 * Physical/Electronic
 * Language (can sources be in more than one language?)
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -311,7 +297,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -326,7 +311,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Name
 * Range date of birth
 * Range date of death
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -345,7 +329,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ## Institution
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -360,7 +343,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Page number
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -375,7 +357,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Title
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -391,7 +372,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 * Title
 * Date of publication
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -405,7 +385,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Name
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 * Configuration File
@@ -425,7 +404,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 ### Attributes
 
 * Name
-* URI
 * Workflow (can it just be a string describing how it was done or should we have a more strict way of representing this?)
 * Date added (internal, will be generated automatically)
 * Configuration File
@@ -446,7 +424,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 * Name
 * Version
-* URI
 * Date added (internal, will be generated automatically)
 * Added by
 
@@ -465,7 +442,6 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Date joined
 
 ### Relationships
-
 
 * User ``IS`` Person
 * Any attribute that is called "Added by" should reference a user (this will happen automatically)
