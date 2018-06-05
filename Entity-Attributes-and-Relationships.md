@@ -395,7 +395,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Validator ``VALIDATES`` Symbolic Music File
 * Validator ``VALIDATEES`` Image File
 * Validator ``VALIDATES`` Audio File
-* Validator ``IS`` Person
+* Validator ``IS`` Person (should it be an user instead?)
 * Validator ``IS`` Software
 
 ## Encoder
@@ -414,7 +414,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Audio File ``ENCODED_WITH`` Encoder
 * Image File ``ENCODED_WITH`` Encoder
 * Source ``ENCODED_BY`` Encoder
-* Encoder ``IS`` Person
+* Encoder ``IS`` Person (should it be an user instead?)
 * Encoder ``IS`` Software
 
 ## Software
