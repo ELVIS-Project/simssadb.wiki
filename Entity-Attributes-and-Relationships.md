@@ -6,10 +6,8 @@ The following are ideas for the attributes and relationships of each entity. Not
 
 ### Attributes
 
-* Title
-* Alternative title
-* Subtitle
-* Opus
+* Title (preferred title)
+* Variant titles
 * Religiosity (Should it just be religious/secular or should we specify a religion?)
 * Bibliographic identifiers
 * Range date composed (maybe this should go in the ``COMPOSED`` relationship between person and musical work)
@@ -76,7 +74,8 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Attributes
 
-* Title
+* Title (preferred title)
+* Variant titles
 * Ordering inside of musical work (i.e 1st movement, 2nd movement, etc)
 * Date added (internal, will be generated automatically)
 * Added by
