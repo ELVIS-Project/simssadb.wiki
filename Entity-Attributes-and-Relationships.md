@@ -232,7 +232,7 @@ Also people might disagree as to what constitutes a region (but that would also 
 * Research Corpus ``CONTAINS`` Audio File
 * Research Corpus ``CONTAINS`` Image File
 * Research Corpus ``CONTAINS`` Extracted Feature
-* Person ``CREATED`` Research Corpus
+* User ``CREATED`` Research Corpus
 
 ## Experimental Study
 
@@ -248,8 +248,8 @@ Also people might disagree as to what constitutes a region (but that would also 
 
 ### Relationships
 
-* Person ``CREATED`` Experimental Study
-* Person ``CONTRIBUTED_TO`` Experimental Study
+* User ``CREATED`` Experimental Study
+* User ``CONTRIBUTED_TO`` Experimental Study
 * Experimental Study ``USES`` Research Corpus
 * Experimental Study ``ASSOCIATED_WITH`` Institution
 
