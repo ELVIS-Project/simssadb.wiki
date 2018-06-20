@@ -21,13 +21,18 @@ TypeError: int() argument must be a string, a bytes-like object or a number, not
 ```
 
 I changed line 947 in the above file from
-
+```python
  return int(value)
+```
+
 to
 
+```python
  if isinstance(value, list):
      return int(value[0])
  return int(value)
+```
+
 This created another error:
 
 ```
@@ -38,12 +43,17 @@ TypeError: int() argument must be a string, a bytes-like object or a number, not
 
 Which I fixed with by changing line 181 from
 
+```python
  result.pk = result_klass(result.pk)
+```
+
 to
 
+```python
  if isinstance(result.pk, list):
     result.pk = result_klass(result.pk[0])
  else:
    result.pk = result_klass(result.pk)
+```
 
 I posted a comment in the Haystack github issue for this problem and I'm waiting for a response to see if there is a better fix.
