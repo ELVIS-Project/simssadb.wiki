@@ -45,3 +45,5 @@ to
     result.pk = result_klass(result.pk[0])
  else:
    result.pk = result_klass(result.pk)
+
+I posted a comment in the Haystack github issue for this problem and I'm waiting for a response to see if there is a better fix.
