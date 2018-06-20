@@ -1,6 +1,6 @@
 I was getting the following error:
 
-Exception Value: 'list' object has no attribute 'split'
+``Exception Value: 'list' object has no attribute 'split'``
 
 I fixed by changing this file: ``<yourpath>/site-packages/haystack/backends/solr_backend.py``
 
