@@ -10,7 +10,10 @@ app_label, model_name = raw_result[DJANGO_CT].split('.')
 ``` 
 to
 ```python 
-app_label, model_name = raw_result[DJANGO_CT].split('.')
+            if isinstance(raw_result[DJANGO_CT], list):
+                app_label, model_name = raw_result[DJANGO_CT][0].split('.')
+            else:
+                app_label, model_name = raw_result[DJANGO_CT].split('.')
 ```
 
 I was getting the following error:
