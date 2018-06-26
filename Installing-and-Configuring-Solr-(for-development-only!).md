@@ -22,8 +22,20 @@ Create an ``elevate.xml`` file that has nothing other than the tags (Solr needs 
 echo "<elevate></elevate>" >> elevate.xml
 ```
 
+Add the following line to your ``solrconfig.xml`` file within the ``config`` tag:
+
+```
+<requestHandler name="/mlt" class="solr.MoreLikeThisHandler" />
+```
+
 Inside your Python Virtual Environment:
 
 ```
-python manage.py build_solr_schema --configure-directory=/usr/local/Cellar/solr/7.3.1/server/solr/simssadb/conf --reload-core http://127.0.0.1:8983/solr/simssadb
+$ python manage.py build_solr_schema --configure-directory=/usr/local/Cellar/solr/7.3.1/server/solr/simssadb/conf --reload-core http://127.0.0.1:8983/solr/simssadb
+```
+
+Rebuild the indexes:
+
+```
+$ python manage.py rebuild_index
 ```
