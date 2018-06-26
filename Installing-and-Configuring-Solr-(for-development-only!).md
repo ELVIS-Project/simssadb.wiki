@@ -7,7 +7,7 @@ $ brew install solr
 Create a core named ``simssadb``
 
 ```
-$ solr create_core simssadb -V
+$ solr create_core -c simssadb -V
 ```
 
 Change it so it does not auto create fields
