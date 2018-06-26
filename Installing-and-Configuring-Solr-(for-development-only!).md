@@ -13,7 +13,7 @@ $ solr create_core -c simssadb -V
 Change it so it does not auto create fields
 
 ```
-$ solr config -c simssadb -property update.autoCreateFields -value false
+$ solr config -c simssadb -p 8983 -property update.autoCreateFields -value false
 ```
 
 Inside your ``/usr/local/Cellar/solr/7.3.1/server/solr/simssadb/conf`` folder create an ``elevate.xml`` file that has nothing other than the tags (Solr needs this for some reason):
