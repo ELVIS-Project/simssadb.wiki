@@ -1,0 +1,29 @@
+Install Solr
+
+```
+$ brew install solr
+```
+
+Create a core named ``simssadb``
+
+```
+$ solr create_core simssadb -V
+```
+
+Change it so it does not auto create fields
+
+```
+$ solr config -c simssadb -property update.autoCreateFields -value false
+```
+
+Create an ``elevate.xml`` file that has nothing other than the tags (Solr needs this for some reason):
+
+```
+echo "<elevate></elevate>" >> elevate.xml
+```
+
+Inside your Python Virtual Environment:
+
+```
+python manage.py build_solr_schema --configure-directory=/usr/local/Cellar/solr/7.3.1/server/solr/simssadb/conf --reload-core http://127.0.0.1:8983/solr/simssadb
+```
