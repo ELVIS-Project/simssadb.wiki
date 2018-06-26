@@ -16,13 +16,13 @@ Change it so it does not auto create fields
 $ solr config -c simssadb -property update.autoCreateFields -value false
 ```
 
-Create an ``elevate.xml`` file that has nothing other than the tags (Solr needs this for some reason):
+Inside your ``/usr/local/Cellar/solr/7.3.1/server/solr/simssadb/conf`` folder create an ``elevate.xml`` file that has nothing other than the tags (Solr needs this for some reason):
 
 ```
 echo "<elevate></elevate>" >> elevate.xml
 ```
 
-Add the following line to your ``solrconfig.xml`` file within the ``config`` tag:
+Add the following line to your ``solrconfig.xml`` (it's in the same folder as the file above) file within the ``config`` tag:
 
 ```
 <requestHandler name="/mlt" class="solr.MoreLikeThisHandler" />
