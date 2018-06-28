@@ -6,7 +6,7 @@ $ brew install solr
 
 Start Solr with a port ID
 ```
-solr start -p 8984
+solr start -p 8983
 ```
 
 Create a core named ``simssadb``
