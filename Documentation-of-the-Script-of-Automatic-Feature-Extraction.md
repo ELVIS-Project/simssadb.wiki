@@ -1,0 +1,1 @@
+## Documentation of the Script of Automatic Feature Extraction
