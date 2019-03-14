@@ -22,4 +22,8 @@ You should be able to use the script as a command-line tool once you have cloned
 For the details of what the specific functions, their inputs and outputs as well as all the parameters, please refer to the script.
 
 ## Connecting the Database
+We have set up a listener event in the database so whenever there is a new symbolic file uploaded through the front-end, we will catch the file and run `extract_features_setup` within `feature_extraction.py`. For details, please refer to `./database/signals.py`.
+
+
+
 ## How to Update the Jsymbolic Version
