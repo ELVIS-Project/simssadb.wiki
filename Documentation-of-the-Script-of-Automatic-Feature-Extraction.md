@@ -1,16 +1,23 @@
 ## Overview
 
-The functions for automatic feature extraction are located within the script of `feature_extraction`, under the folder of `feature_extraction`, which can extract features for either a single symbolic file, or all the files under a folder. You can specify the variable `path` to do so. 
+The functions for automatic feature extraction are located within the script of `feature_extraction.py`, under the folder of `feature_extraction`, which can extract features for either a single symbolic file, or all the files under a folder. 
 
-Regarding the generated outputs:
+## Usage
 
-* All the outputs will be stored under the folder of `path`, and if `path` is a file, the outputs will be stored in the parent folder of that file.
-* We will directly extract features for all the MIDI files, and the feature files will be stored under the folder of `extracted_features`.
+The script `feature_extraction.py` can be used as a command-line tool. To see the usage, please run `feature_extraction.py --help`. 
+
+It is also used by the back-end of the database. Whenever there is a new symbolic file uploaded in the front end, it triggers the function and automatically extracts the features and saved in the database.
+
+## Detailed functionality
+
+* The main entry of the function is called `extract_features_setup`, which takes the jsymbolic `.jar` file, the jsymbolic configuration file, and extract features for the file(s) specified in the parameter of `--path`. 
+* All the outputs will be stored under the folder of `--path`, and if `--path` is a file, the outputs will be stored in the parent folder of that file. All the following file names and folder names are located under the directory of `--path`.
+* Features will be directly extracted for all the MIDI files, and they will be stored under the folder of `extracted_features`.
 * If the symbolic format is `.abc`, `.krn`, `.ly`, `.mei`, and `.xml`, we will use [music21](https://web.mit.edu/music21/) to convert them into MIDI and use [jsymbolic](http://jmir.sourceforge.net/jSymbolic.html) to extract features. The converted files will be stored in `conversion` folder. For other file formats, we won't process them.
 * Under the folder of `extracted_features`, there are two log files: `extract_features_log.txt` and `extract_features_error_log.txt`, which record all the information of a file either manage or fail to extract features. They can be used for debugging errors. 
-* There is also a log file denoting all the standard output (`standard_output_log.txt`), which records: (1) How many files are within the folder; (2) how many are processed; and among all the processed files, (3) how many are MIDI files, and (4) how many manage to extract features; (5) how many processed files are in other formats; (6) how many of them manage to convert and (7) how many of them manage to extract features. 
+* There is also a log file denoting all the standard output (`standard_output_log.txt`), which records: (1) How many files are within the folder; (2) how many are processed; and among all the processed files, (3) how many are MIDI files, and (4) how many manage to extract features; (5) how many processed files are in other formats; (6) how many of them manage to convert and (7) how many of them manage to extract features. Also another log file called `conversion_error_log.txt` records (1) all the files that are not processed and (2) all the error messages where a file fails to convert into MIDI. 
 
-You should run the script once you have cloned the project and install all the package via `pip install -r requirements.txt`, since the whole project already contains Jsymbolic and dozens of symbolic music under `media` folder for you to begin with.
+You should be able to use the script as a command-line tool once you have cloned the project and installed all the package via `pip install -r requirements.txt`.
 
 For the details of what the specific functions, their inputs and outputs as well as all the parameters, please refer to the script.
 
