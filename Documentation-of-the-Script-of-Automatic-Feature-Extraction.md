@@ -22,9 +22,7 @@ You should be able to use the script as a command-line tool once you have cloned
 For the details of what the specific functions, their inputs and outputs as well as all the parameters, please refer to the script.
 
 ## Connecting the Database
-We have set up a listener event in the database so whenever there is a new symbolic file uploaded through the front-end, we will catch the file and run `extract_features_setup` within `feature_extracting.py`. 
-
-
-
+We have set up a listener function (`run_jsymbolic`) in the database so whenever there is a new symbolic file uploaded through the front-end, we will catch the file and run `extract_features_setup` within `feature_extracting.py`. When the features are extracted, they will be saved in the DB feature table. All the paths of the feature files will be linked as well. These files can be displayed and downloaded from the front-end. For details, please refer to `signals.py`.
 
 ## How to Update the Jsymbolic Version
+When there is a new jsymbolic version available, please replace the folder `jSymbolic_2_2_user` under `feature_extraction` into the newest version. Then, change the variables defined in `signals.py` and `update_jsymbolic.py` which specify the version of jsymbolic, `.jar` file path, config file path, and feature description file path. Afterwards, simply run `update_jsymbolic.py`, which will erase all the feature definitions and feature values in the database and re-extraction features using the new jsymbolic for all the symbolic files stored in the DB. 
