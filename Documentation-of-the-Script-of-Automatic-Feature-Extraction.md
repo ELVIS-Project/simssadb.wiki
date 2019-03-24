@@ -1,10 +1,10 @@
 ## Overview
 
-The functions for automatic feature extraction are located within the script of `feature_extraction.py`, under the folder of `feature_extraction`, which can extract features for either a single symbolic file, or all the files under a folder. 
+The functions for automatic feature extraction are located within the script of `feature_extracting.py`, under the folder of `feature_extraction`, which can extract features for either a single symbolic file, or all the files under a folder. 
 
 ## Usage
 
-The script `feature_extraction.py` can be used as a command-line tool. To see the usage, please run `feature_extraction.py --help`. 
+The script `feature_extracting.py` can be used as a command-line tool. To see the usage, please run `feature_extraction.py --help`. 
 
 It is also used by the back-end of the database. Whenever there is a new symbolic file uploaded in the front end, it triggers the function and automatically extracts the features and saved in the database.
 
@@ -15,14 +15,15 @@ It is also used by the back-end of the database. Whenever there is a new symboli
 * Features will be directly extracted for all the MIDI files, and they will be stored under the folder of `extracted_features`.
 * If the symbolic format is `.abc`, `.krn`, `.ly`, `.mei`, and `.xml`, we will use [music21](https://web.mit.edu/music21/) to convert them into MIDI and use [jsymbolic](http://jmir.sourceforge.net/jSymbolic.html) to extract features. The converted files will be stored in `conversion` folder. For other file formats, we won't process them.
 * Under the folder of `extracted_features`, there are two log files: `extract_features_log.txt` and `extract_features_error_log.txt`, which record all the information of a file either manage or fail to extract features. They can be used for debugging errors. 
-* There is also a log file denoting all the standard output (`standard_output_log.txt`), which records: (1) How many files are within the folder; (2) how many are processed; and among all the processed files, (3) how many are MIDI files, and (4) how many manage to extract features; (5) how many processed files are in other formats; (6) how many of them manage to convert and (7) how many of them manage to extract features. Also another log file called `conversion_error_log.txt` records (1) all the files that are not processed and (2) all the error messages where a file fails to convert into MIDI. 
+* There is also a log file denoting all the standard output (`standard_output_log.txt`), which records: (1) How many files are within the folder; (2) how many are processed; and among all the processed files, (3) how many are MIDI files, and (4) how many manage to extract features; (5) how many processed files are in other formats; (6) how many of them manage to convert and (7) how many of them manage to extract features. Also, another log file called `conversion_error_log.txt` records (1) all the files that are not processed and (2) all the error messages where a file fails to convert into MIDI. 
 
 You should be able to use the script as a command-line tool once you have cloned the project and installed all the package via `pip install -r requirements.txt`.
 
 For the details of what the specific functions, their inputs and outputs as well as all the parameters, please refer to the script.
 
 ## Connecting the Database
-We have set up a listener event in the database so whenever there is a new symbolic file uploaded through the front-end, we will catch the file and run `extract_features_setup` within `feature_extraction.py`. For details, please refer to `./database/signals.py`.
+We have set up a listener event in the database so whenever there is a new symbolic file uploaded through the front-end, we will catch the file and run `extract_features_setup` within `feature_extracting.py`. 
+
 
 
 
