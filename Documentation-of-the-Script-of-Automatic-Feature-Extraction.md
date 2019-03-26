@@ -28,3 +28,6 @@ We have set up a listener function (`run_jsymbolic`) in the database so whenever
 When there is a new jsymbolic version available, please replace the folder `jSymbolic_2_2_user` under `feature_extraction` into the newest version. Then, change the variables defined in `signals.py` and `update_jsymbolic.py` which specify the version of jsymbolic, `.jar` file path, config file path, and feature description file path. Afterwards, simply run `update_jsymbolic.py`, which will erase all the feature definitions and feature values in the database and re-extraction features using the new jsymbolic for all the symbolic files stored in the DB. 
 ### Note
 Before you update the new version, please back up all the existing files (feature files, log files) within `symbolic_music` folder, since the files will be overwritten. The backed up files can be used for research archives, maybe uploaded onto cloud and saved as a URL in the DB (to be discussed later).
+
+## Things to do for Deployment
+Since we need to download the jsymbolic configuration file through the front end, we need to copy the configuration file from `feature_extraction/jsymbolic_2_2_user/` into `media/`.
