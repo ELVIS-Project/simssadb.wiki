@@ -30,4 +30,4 @@ When there is a new jsymbolic version available, please replace the folder `jSym
 Before you update the new version, please back up all the existing files (feature files, log files) within `symbolic_music` folder, since the files will be overwritten. The backed up files can be used for research archives, maybe uploaded onto cloud and saved as a URL in the DB (to be discussed later).
 
 ## Things to do for Deployment
-Since we need to download the jsymbolic configuration file through the front end, we need to copy the configuration file from `feature_extraction/jsymbolic_2_2_user/` into `media/`.
+Since we need to download the jsymbolic configuration file through the front end, we need to copy the configuration file from `feature_extraction/jsymbolic_2_2_user/` into `media/`; same action goes for jsymbolic definition file, which means we need to copy it from `feature_extraction/jsymbolic_2_2_user/` into `media/`.
