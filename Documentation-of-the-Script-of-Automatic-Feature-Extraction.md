@@ -31,3 +31,5 @@ Before you update the new version, please back up all the existing files (featur
 
 ## Things to do for Deployment
 Since we need to download the jsymbolic configuration file through the front end, we need to copy the configuration file from `feature_extraction/jsymbolic_2_2_user/` into `media/`; same action goes for jsymbolic definition file, which means we need to copy it from `feature_extraction/jsymbolic_2_2_user/` into `media/`.
+
+Also, if jSymbolic is not working properly, always download the newest `2.2` version online to replace the local folder, since the file structure might be corrupted!
