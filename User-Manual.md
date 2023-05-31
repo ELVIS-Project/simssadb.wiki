@@ -39,6 +39,7 @@ If you are searching for something in the simssa database, consider the followin
 2. Spelling
 - Spelling from the 14th and 15th centuries differs from spelling today. Consider Antoine Busnoys' _Au gre de mes ieulx_. Consider searching for the composer rather than the name of their work if you are unsure of the spelling found in the database.
 - Consider also Johannes Martini's _Il est tousjours_, which cannot be found by searching for _toujours_ nor _tous_.
+- _Est_ and _es_ are not the same. Spelling from certain sources may not exactly match what is in the simssa database. Consider alternate spelling, or consider removing words with multiple spellings from your query.
 
 3. Spacing
 - Ensure your queries are spaced correctly. _Estil merchy_ cannot be found by querying _Est il merchy_.
