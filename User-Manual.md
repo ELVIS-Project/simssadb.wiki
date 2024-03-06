@@ -32,7 +32,7 @@ SimssaDB emphasizes the importance of tracking provenance and of validating info
 <p align=center>
 <img width="800" alt="Upload page's autofill element for musical work titles" src="https://github.com/ELVIS-Project/simssadb/assets/77650832/dcd0d04b-e1aa-411d-8db4-bdea61f3601c">
 </p>
-The first page of the upload form is for the metadata about the musical work. When you click the submit button at the bottom of the page, it will bring you to a second upload form for the metadata about the file you are uploading, as well as for the file itself to be inserted. 
+The first page of the upload form is for the metadata about the musical work. When you click the submit button at the bottom of the page, it will bring you to a second upload form for the metadata about the file you are uploading, as well as for the file itself to be inserted. If you only plan to add metadata about a work, you may leave the second form blank and simply press submit.
 
 
 # Query Formatting
