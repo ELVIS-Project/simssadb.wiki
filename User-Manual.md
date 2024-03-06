@@ -2,9 +2,12 @@ Welcome to SimssaDB! This page will explain how to use SimssaDB from a user's pe
 
 ## Search
 
-You may search or browse for the piece that you want via content or metadata. Enter a word to query for in the search bar and apply filters as desired before clicking filter. To search by content extracted by jSymbolic, filter by features  by clicking any label on the right hand side, such as Chords and Vertical Interval Features, which will show a drop-down screen that allows for specifying feature-range searches via a slider.
+You may search or browse for the piece that you want via content or metadata. Enter a word in the search bar to query all musical works for matches in the work's name or composer.
 
-![Search page screenshot](https://github.com/rebmizrahi/simssadb/assets/77650832/646cfdf6-1b65-4320-867b-39001d1af88d)
+<p align="center">
+<img width="800" alt="Screenshot of the Search Page" src="https://github.com/ELVIS-Project/simssadb/assets/77650832/bd3a916d-7228-489c-9355-20e790e0ddf1"> <img width="800" alt="Screenshot of the Search Page with search results for word 'maggio'" src="https://github.com/ELVIS-Project/simssadb/assets/77650832/51aabe1d-0c97-4f38-8a38-dfe7a9798eee">
+</p>
+
 
 ### Filters:
 You may filter your search results by the options on the left hand side when applicable. Genre (Type of work) refers to the type of musical work, like Song, Mass, and Motet, while Genre (Style) can refer to styles such as Renaissance.
@@ -12,21 +15,25 @@ You may filter your search results by the options on the left hand side when app
 ### Features:
 A feature is quantitative information that measures a characteristic of a segment of music in a simple, consistent and precisely-defined way. As features are represented numerically, you can filter for ranges of features. For example, filter for musical works less than a minute long; with at least two independent voices; with at least 20 pitches; and so on.
 The measurements of features vary. Duration is measured in seconds. Amount of a feature is measured against the total amount in the piece; i.e., amount of staccato represents the number of notes with a duration less than 0.1 seconds, divided by the total number of notes in the piece. Prevalence is also a fraction; i.e., prevalence of the most common pitch refers to the fraction of notes that correspond to the most common pitch.
+<p align="center"> <img width="800" alt="Screenshot of search result for query 'maggio', with filters applied." src="https://github.com/ELVIS-Project/simssadb/assets/77650832/b6739cfa-c6cb-4b4d-bf06-9637cd00caf8"> </p>
 For more explanation on features, visit [jSymbolic's manual](https://jmir.sourceforge.net/manuals/jSymbolic_manual/home.html), which explains the features that may be extracted by the software.
 
 ## Download
 Once you locate the file(s) you would like to download, you may add the file to your cart by clicking the downwards-pointing arrow to reveal the green '+' button directly from the search page as seen in the below image. You may also click the file to view more information and use the same green '+' button from that page.
-
-![237157660-c58da333-714e-4243-baba-7850a10b3c0c](https://github.com/rebmizrahi/simssadb/assets/77650832/79db196d-99ac-4284-95c2-c61ed053af3f)
+<p align="center"><img width="800" alt="Screenshot of search result for 'maggio' with related files that may be added to cart shown." src="https://github.com/ELVIS-Project/simssadb/assets/77650832/72df21ab-47d2-464a-8773-ba77e284d336"></p>
 
 Download the files that you have added to your cart by clicking the Download Cart tab, where you may review your downloads and select the Download Your Cart! button.
 
 ## Input   
-To upload a file, one must input the relevant information. SimssaDB emphasizes the importance of tracking provenance and of validating information.
+You may add files or metadata about a musical work into the database using the Upload page. To upload a file, one must input the relevant information. 
 
-An account is required to upload files. The original uploader's account is the only one who can edit and delete their uploaded files.
+SimssaDB emphasizes the importance of tracking provenance and of validating information. Please ensure that you are not adding information into the database that already exists. For each section of metadata, there is a checkbox with which you can indicate if this is new metadata that does not exist in the database, or if it does exist in the database, and you are selecting a pre-existing piece of information. Please attempt at selecting from the database before inputting your own information. For example, if you want to add an XML file to the piece Missa Inviolata by Pierre (de) La Rue, you can type the title of the musical work into the respective autofill input element to see if it exists, and select it if it does to avoid duplicates.
 
-The upload page can be reached from the main page. It is currently under construction.
+<p align=center>
+<img width="800" alt="Upload page's autofill element for musical work titles" src="https://github.com/ELVIS-Project/simssadb/assets/77650832/dcd0d04b-e1aa-411d-8db4-bdea61f3601c">
+</p>
+The first page of the upload form is for the metadata about the musical work. When you click the submit button at the bottom of the page, it will bring you to a second upload form for the metadata about the file you are uploading, as well as for the file itself to be inserted. 
+
 
 # Query Formatting
 
