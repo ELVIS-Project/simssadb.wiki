@@ -17,6 +17,6 @@
 [erd]: https://github.com/ELVIS-Project/simssadb/wiki/Entity-Attributes-and-Relationships
 [hackyfix]: https://github.com/ELVIS-Project/simssadb/wiki/Hacky-fix-to-Django-Haystack-and-Solr-issue
 [solr]: https://github.com/ELVIS-Project/simssadb/wiki/Installing-and-Configuring-Solr-(for-development-only!)
-[dta]: https://github.com/ELVIS-Project/simssadb/wiki/Linked-Data-Sources
+[data]: https://github.com/ELVIS-Project/simssadb/wiki/Linked-Data-Sources
 [db]: https://github.com/ELVIS-Project/simssadb/wiki/Populating-the-database
 [upload]: https://github.com/ELVIS-Project/simssadb/wiki/Upload-Form-Documentation
